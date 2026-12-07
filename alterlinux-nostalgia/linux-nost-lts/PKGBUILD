@@ -7,7 +7,7 @@
 # kernel.org tree. Config is tuned for low-memory old hardware.
 
 pkgbase=linux-nost-lts
-pkgver=6.18.66
+pkgver=6.18.67
 pkgrel=1
 pkgdesc='LTS Linux for nostalgic 32-bit machines'
 url='https://www.kernel.org/'
@@ -42,7 +42,7 @@ source_i686=(config.i686)
 source_pentium4=(config.pentium4)
 # b2sums pin the exact upstream tarball, so verify by hash only (the build
 # containers lack the kernel PGP keys, and this keeps parity with the other pkgs).
-b2sums=('a41ac45b1013efd1ddb62afb37a24dd6ff191b6f38864083033391671efcfab0a40e045c407367a457615cda67426155e1387a66ec159ebda777428b75f2be4c'
+b2sums=('f688545c01d3aaceb7f44d7741c49598c1567a7235d715df713beeaefe80550a5375948facaeba3ea7a107dea9f893d44d9cb3c907375a61819a2a4653bd5f13'
         '165ab9dd8cedeaae5327accc1581c19cf0be55f923b03feb889cad3351b74c7c4cd3d3c206938e5152bfe1d947513dea8f630f8f5544099ec13d16d254725c40')
 b2sums_i486=('8e8db0219dabd4f4db16c52c95491cdc321841e2fe9256b9aef442de2b212884e318ca1aa8f507291560744422111758ffc57c4ed5b8ab8f1f15ba09c5680bb7')
 b2sums_i686=('fa8f1c8f10f7a19983197472c86c391c82eff3af6c0e73790ca5a84a8e917af6d5a0e144373c7d6046d46cf7660945e135574ac90985dc861b7fb7a7bc57b745')

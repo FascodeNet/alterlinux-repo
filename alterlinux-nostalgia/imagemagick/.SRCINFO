@@ -1,6 +1,6 @@
 pkgbase = imagemagick
 	pkgdesc = An image viewing/manipulation program
-	pkgver = 7.1.2.36
+	pkgver = 7.1.2.37
 	pkgrel = 1
 	url = https://www.imagemagick.org/
 	arch = i486
@@ -72,8 +72,8 @@ pkgbase = imagemagick
 	backup = etc/ImageMagick-7/type.xml
 	backup = etc/ImageMagick-7/type-dejavu.xml
 	backup = etc/ImageMagick-7/type-ghostscript.xml
-	source = git+https://github.com/ImageMagick/ImageMagick#tag=7.1.2-36
-	b2sums = 0a1c91c66b4a038b2f089d854a36919a75989d1afc95e6ebece916fe0bd3a3b8fcf1efdb044c01786286eb998690130e1ac8970eaf87ed6e26a4b44a6513527c
+	source = git+https://github.com/ImageMagick/ImageMagick#tag=7.1.2-37
+	b2sums = b13cb3c3db9e646eb19bab639688da1bd96451a9dcb4013fb1adad9fb65f3deb94498552910ec5bdebc4c90addbe08b659184c949a067e7a3ce907d5fc231ee7
 	makedepends_i486 = librsvg-og
 	optdepends_i686 = libjxl: JPEG XL support
 	makedepends_i686 = librsvg
