@@ -1,6 +1,6 @@
 pkgbase = go
 	pkgdesc = Core compiler tools for the Go programming language
-	pkgver = 1.27.4
+	pkgver = 1.27.5
 	pkgrel = 1
 	epoch = 2
 	url = https://go.dev/
@@ -11,14 +11,14 @@ pkgbase = go
 	makedepends = git
 	provides = go-pie
 	replaces = go-pie
-	noextract = go-bootstrap-1.27.4-linux-386.tar.gz
+	noextract = go-bootstrap-1.27.5-linux-386.tar.gz
 	options = !strip
 	options = staticlibs
-	source = https://go.dev/dl/go1.27.4.src.tar.gz
+	source = https://go.dev/dl/go1.27.5.src.tar.gz
 	source = go-i486-softfloat-atomics.patch
-	source = go-bootstrap-1.27.4-linux-386.tar.gz::https://go.dev/dl/go1.27.4.linux-386.tar.gz
-	sha256sums = 73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099
+	source = go-bootstrap-1.27.5-linux-386.tar.gz::https://go.dev/dl/go1.27.5.linux-386.tar.gz
+	sha256sums = 72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779
 	sha256sums = 5a984599a7149d53a8b7334b5fd653a1ea0a3e041b5fbd97fb502ec0ea0f116b
-	sha256sums = 6ecb45737d2315acb0dbbc97ea8e13e7c19d4c796abe8d68907c40bce6f50bf7
+	sha256sums = 55e419f43a03c4e560658ffc0ba28b4c7c1e0b7b609305bfc3afebf0f996e1c1
 
 pkgname = go

@@ -7,7 +7,7 @@
 
 pkgname=go
 epoch=2
-pkgver=1.27.4
+pkgver=1.27.5
 pkgrel=1
 pkgdesc='Core compiler tools for the Go programming language'
 arch=('i486' 'i686' 'pentium4')
@@ -21,9 +21,9 @@ source=("https://go.dev/dl/go${pkgver}.src.tar.gz"
         "go-i486-softfloat-atomics.patch"
         "go-bootstrap-${pkgver}-linux-386.tar.gz::https://go.dev/dl/go${pkgver}.linux-386.tar.gz")
 noextract=("go-bootstrap-${pkgver}-linux-386.tar.gz")
-sha256sums=('73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099'
+sha256sums=('72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779'
             '5a984599a7149d53a8b7334b5fd653a1ea0a3e041b5fbd97fb502ec0ea0f116b'
-            '6ecb45737d2315acb0dbbc97ea8e13e7c19d4c796abe8d68907c40bce6f50bf7')
+            '55e419f43a03c4e560658ffc0ba28b4c7c1e0b7b609305bfc3afebf0f996e1c1')
 
 prepare() {
   cd $pkgname
