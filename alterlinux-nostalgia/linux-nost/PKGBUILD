@@ -3,7 +3,7 @@
 # and the archlinux32 linux overlay.
 
 pkgbase=linux-nost
-pkgver=7.3.7.arch1
+pkgver=7.3.8.arch1
 pkgrel=1
 pkgdesc='Linux for nostalgic 32-bit machines'
 url='https://github.com/archlinux/linux'
@@ -45,8 +45,8 @@ source_i686=(config.i686)
 source_pentium4=(config.pentium4)
 # b2sums pin the exact upstream tarball/patch, so verify by hash only (the build
 # containers lack the kernel PGP keys, and this keeps parity with the other pkgs).
-b2sums=('3a1e78505f93384354c0e0561b88e46dbbb92e35d0a0187a65c385324a5c3491363dbba9fd7bf4f95a12e8b878fbdd74fbc216f1b461a1f4c1df516edd597efd'
-        '5fd182a189e7b6874b5c94c6f2f1ad4a60fa09ccf83e8de4066ffcb6b32526943b4814018eb5c66f5a6b383c34615cea2edac25ea678e1dad13131f629c77fe8'
+b2sums=('5873e9fbacb6f5e5e8fbea280bd0372bc3b4dfd532716ec64910fda23191e7890e9b63e7da2eb9349211e3bf8f7e33a55f5385c6febd389a78b49498e00971ad'
+        '3e04101dd7f3cd9f5d50f70a7d719e06be1e01e8d581c588198d43295297f4eb20ac34971860bb85515aa6169f24ecc27314debff79e3e8b15bc1c07f4de9798'
         '165ab9dd8cedeaae5327accc1581c19cf0be55f923b03feb889cad3351b74c7c4cd3d3c206938e5152bfe1d947513dea8f630f8f5544099ec13d16d254725c40')
 b2sums_i486=('a60634d24ff4dc47ab8b2bab5d45a1a620443bef6999eccff15ae67dbf8353bc6c29c5078c7568cfa55aaf70bc7beb1912cb025aa2f189c1e182da37bd66a034'
              'fd19e3eb3e2210022aa6f83c021ec8482a734bceb164bb6949ebfdd57a0b8a34527684d415e231cd6e5dfb0d5cfcb352b296cabeb51721e5ea4526f17a115ef2'
