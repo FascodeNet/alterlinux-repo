@@ -10,7 +10,7 @@
 # proper needs a harfbuzz update, tracked separately.
 
 pkgname=imagemagick
-pkgver=7.1.2.37
+pkgver=7.1.2.38
 _pkgver=${pkgver%.*}-${pkgver##*.}
 pkgrel=1
 pkgdesc='An image viewing/manipulation program'
@@ -81,7 +81,7 @@ checkdepends=(gsfonts
               ttf-dejavu)
 replaces=(imagemagick-doc)
 source=(git+https://github.com/ImageMagick/ImageMagick#tag=$_pkgver)
-b2sums=('b13cb3c3db9e646eb19bab639688da1bd96451a9dcb4013fb1adad9fb65f3deb94498552910ec5bdebc4c90addbe08b659184c949a067e7a3ce907d5fc231ee7')
+b2sums=('24ed8d5b2493ea3af3dc56f31a0976e04282ec8850cb16c7c407925a2a17ec5ed7a7c952aeab2ed7a4f9f935d63d5eb3362a318c58da5887e0e1bf61be0b090c')
 
 build() {
   cd ImageMagick
