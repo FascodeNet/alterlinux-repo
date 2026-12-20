@@ -1,18 +1,20 @@
 # Maintainer: hayao <shun819.mail at gmail.com>
 # Based on the Arch Linux meson package by Jan Alexander Steffens (heftig).
 
-# archlinux32 ships meson 1.4.0, too old to build fontconfig 2.17 (needs >=1.6.1)
-# and other current sources. This hosts meson 1.11.2 for the nostalgia build
-# environment; it also ships the arch-meson wrapper that the fontconfig PKGBUILD
-# calls. Docs and the (very heavy) test suite are dropped to keep it buildable on
-# archlinux32; the signed git tag is fetched unsigned.
+# archlinux32 ships meson 1.4.0/1.6.0, too old to build fontconfig 2.18
+# (needs >=1.11) and other current sources. This hosts meson 1.12.1 for the
+# nostalgia build environment; it also ships the arch-meson wrapper that the
+# fontconfig PKGBUILD calls. Docs and the (very heavy) test suite are dropped
+# to keep it buildable on archlinux32; the signed git tag is fetched unsigned.
+# Built per arch because i486 ships Python 3.12 while i686/pentium4 ship 3.11;
+# an arch=any wheel installs into only one of those site-packages paths.
 
 pkgname=meson
 pkgver=1.12.1
-pkgrel=1
+pkgrel=2
 pkgdesc="High productivity build system"
 url="https://mesonbuild.com/"
-arch=(any)
+arch=('i486' 'i686' 'pentium4')
 license=(Apache-2.0)
 depends=(
   bash
@@ -42,6 +44,11 @@ b2sums=('4995b1a06b106c0cda8d3cbd2d09d4069422875abbeb0e7717579d477ea36714a08c92f
 
 build() {
   cd meson
+  # i486 moved to python 3.12 while python-ordered-set and python-tomli still
+  # install under python3.11; setuptools needs them importable.
+  if [[ $CARCH == i486 ]]; then
+    export PYTHONPATH="/usr/lib/python3.11/site-packages${PYTHONPATH:+:$PYTHONPATH}"
+  fi
   python -m build --wheel --no-isolation
 }
 

@@ -1,9 +1,11 @@
 pkgbase = meson
 	pkgdesc = High productivity build system
 	pkgver = 1.12.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://mesonbuild.com/
-	arch = any
+	arch = i486
+	arch = i686
+	arch = pentium4
 	license = Apache-2.0
 	makedepends = git
 	makedepends = python-build
