@@ -13,7 +13,7 @@ pkgbase = fontconfig
 	makedepends = docbook-utils
 	makedepends = git
 	makedepends = gperf
-	makedepends = meson>=1.6.1
+	makedepends = meson>=1.11
 	makedepends = perl-sgmls
 	depends = bash
 	depends = expat

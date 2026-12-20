@@ -6,9 +6,8 @@
 # program (pcmanfm and the whole GTK stack) aborts with
 # "undefined symbol: FcConfigSetDefaultSubstitute" until fontconfig is >=2.17.
 # 2.17.1 is the lowest version that carries the symbol; verified to fix pcmanfm.
-# 2.18 is avoided on purpose: it needs meson >=1.11 while 2.17 needs only >=1.6.1.
-# archlinux32's meson is 1.4.0, so the BUILD environment still needs a newer
-# meson (>=1.6.1) to build this. The signed git tag is fetched unsigned (the
+# 2.18 needs meson >=1.11, newer than archlinux32's 1.4.0/1.6.0, so the build
+# environment uses our meson package. The signed git tag is fetched unsigned (the
 # container has no fontconfig signing keys).
 
 pkgname=fontconfig
@@ -30,7 +29,7 @@ makedepends=(
   docbook-utils
   git
   gperf
-  'meson>=1.6.1'
+  'meson>=1.11'
   perl-sgmls
 )
 provides=(fontconfig-docs)
