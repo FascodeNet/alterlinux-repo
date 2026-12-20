@@ -29,6 +29,9 @@ prepare() {
 }
 
 build() {
+	# archlinux32's rubygems lives in /usr/lib/ruby, which ruby 3.0 does not search.
+	export RUBYLIB="/usr/lib/ruby${RUBYLIB:+:$RUBYLIB}"
+
 	cmake -B build -S "${pkgname}-${pkgver}" \
 		-DDOCS=off \
 		-DCMAKE_BUILD_TYPE='None' \
