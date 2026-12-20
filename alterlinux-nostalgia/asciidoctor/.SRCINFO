@@ -1,7 +1,7 @@
 pkgbase = asciidoctor
 	pkgdesc = An implementation of AsciiDoc in Ruby
 	pkgver = 2.0.26
-	pkgrel = 1
+	pkgrel = 2
 	url = https://asciidoctor.org
 	arch = any
 	license = MIT
